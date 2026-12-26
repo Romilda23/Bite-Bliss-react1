@@ -1,0 +1,53 @@
+*{
+    margin:0;
+    padding:0;
+    background-color: rgb(250, 235, 237);
+     font-family: "Grenze Gotisch", serif;
+}
+#nav{
+    background-color: rgb(250, 235, 237);
+    padding: 30px;
+    position: relative;
+}
+#title{
+    position: absolute;
+    top:-2px;
+    color: rgb(221, 3, 3);
+    font-size:50px;
+}
+#clr{
+    color: rgb(0, 0, 0);
+}
+#list{
+    display: flex;
+    gap:80px;
+    justify-content: center;
+    position: absolute;
+    left:550px;
+    top:18px;
+}
+#list li{
+    list-style: none;
+}
+#list li a{
+    text-decoration: none;
+    font-size:23px;
+    font-weight: 500;
+    color: rgb(3, 3, 3);
+}
+#list li ::selection{
+    background-color: purple;
+    color: white;
+}
+#ordernow{
+    color: rgb(255, 255, 255);
+    background-color: rgb(168, 1, 1);
+    padding:8px;
+    position: absolute;
+    top:11px;
+    left:1200px;
+    font-size: 18px;
+    border-radius: 30px;
+    border:1px solid white;
+    cursor: pointer;
+}
